@@ -1,0 +1,5 @@
+print("ingrese un numero entero")
+num = int(input())
+num = float(num)
+print(type(num))
+print(num)
